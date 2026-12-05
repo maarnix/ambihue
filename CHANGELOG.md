@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.5] - 2026-12-05
+
+### Fixed
+- Add-on crashed when the Hue streaming session was already closed at
+  teardown (black screen timeout, TV standby or bridge-side disconnect);
+  a dead stream is now logged and ignored
+
 ## [2.0.4] - 2026-07-02
 
 ### Security
