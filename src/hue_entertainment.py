@@ -101,8 +101,12 @@ class HueEntertainmentGroupKit:
         # with application continuously
         time.sleep(0.1)
 
-        # Stop the streaming session
-        self._streaming.stop_stream()
+        # Stop the streaming session. The library raises if the connection has
+        # already dropped (e.g. the bridge closed it); teardown must not crash.
+        try:
+            self._streaming.stop_stream()
+        except OSError as err:
+            logger.warning(f"Streaming session was already closed: {err}")
 
     def __del__(self) -> None:
         self.close()
