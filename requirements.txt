@@ -11,6 +11,7 @@ httpx>=0.27.0,<1.0.0             # HTTP client for Python
 # https://github.com/hrdasdominik/hue-entertainment-pykit
 # dependencies: https://github.com/hrdasdominik/hue-entertainment-pykit/blob/main/pyproject.toml
 # hue-entertainment-pykit requires Python<=3.12
-hue-entertainment-pykit>=0.1.0,<1.0.0
+# 0.9.5 adds the AES-128-GCM DTLS cipher that current Hue bridge firmware requires
+hue-entertainment-pykit>=0.9.5,<1.0.0
 
 # python-mbedtls==2.10.1  # the newest version # https://pypi.org/project/python-mbedtls/2.10.1/

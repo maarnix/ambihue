@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.0.7] - 2026-12-22
+
+### Fixed
+- Hue streaming failed with "A fatal alert message was received from our
+  peer": `hue-entertainment-pykit` 0.9.4 only offers an AES-256 DTLS cipher,
+  while the bridge requires AES-128-GCM. Require 0.9.5 or newer, which also
+  forces the add-on image to reinstall the library instead of reusing the
+  cached one
+
 ## [2.0.6] - 2026-12-18
 
 ### Fixed
